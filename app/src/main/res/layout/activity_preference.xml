@@ -1,0 +1,29 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <RadioGroup
+        android:id="@+id/genreGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RadioButton android:text="Pop"/>
+        <RadioButton android:text="Rock"/>
+        <RadioButton android:text="Hip-Hop"/>
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/saveBtn"
+        android:text="Save Preference"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- 👇 ADD THIS -->
+    <Button
+        android:id="@+id/backBtn"
+        android:text="Back"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</LinearLayout>
